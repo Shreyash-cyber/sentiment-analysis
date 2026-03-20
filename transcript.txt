@@ -1,0 +1,10 @@
+[CLIENT]: bhai delivery late hai, not happy at all
+[SELLER]: kal ho jayega, wait karo
+[CLIENT]: kal bhi bola tha, this is not acceptable yaar
+[SELLER]: yeh mera problem nahi hai, logistics ka issue hai
+[CLIENT]: toh main kya karun? refund do ya delivery do
+[SELLER]: refund process mein 7 din lagenge
+[CLIENT]: 7 din? this is ridiculous, I want to talk to manager
+[SELLER]: manager available nahi hai abhi, kal call karenge
+[CLIENT]: kal kal kal... always tomorrow. I will complain online
+[SELLER]: aapki marzi, hum kya kar sakte hain
